@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+results/
+reports/
+*.local.json
+*-run.json
+*-results.json
+*-report.json
+corpus.json
